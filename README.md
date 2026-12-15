@@ -5,7 +5,7 @@
 I'm an aspiring software developer interested in Artificial Intelligence, Machine Learning, Full-Stack Development, and IoT-based solutions.
 
 - 🎓 Pursuing B.E. Computer Science and Engineering
-- 🤖 Interested in AI, Machine Learning, and Computer Vision
+- 🤖 Interested in AI, Machine Learning and Full-Stack Development
 - 💻 Building practical software and real-world projects
 - 🌱 Continuously learning and improving my technical skills
 
@@ -21,13 +21,12 @@ An intelligent road monitoring solution that uses computer vision and IoT to ide
 
 ## 🛠️ Technical Skills
 
-- **Programming:** C, Python, Java, JavaScript
-- **Frontend:** HTML, CSS, React, Tailwind CSS
-- **Backend:** Python Flask, Node.js, Express.js
+- **Programming:** Python, Java, C
+- **Frontend:** HTML, CSS
 - **Database:** MySQL, MongoDB
-- **AI/ML:** Machine Learning, YOLOv8, Computer Vision
-- **Tools:** Git, GitHub, VS Code, Firebase
-- **Cloud & DevOps:** Google Cloud, Docker, Terraform, Jenkins
+- **AI/ML:** Machine Learning 
+- **Tools:** Git, GitHub, VS Code, 
+- **Cloud & DevOps:** Google Cloud, Jenkins
 
 ## 📌 Connect With Me
 
