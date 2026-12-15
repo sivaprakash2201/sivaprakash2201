@@ -13,7 +13,7 @@ I'm an aspiring software developer interested in Artificial Intelligence, Machin
 
 ### Email Reminder System
 
-A full-stack application that automates email reminders with secure user authentication, scheduled notifications, and reminder management using React.js, Node.js, Express.js, and MongoDB.
+A full-stack email reminder application with automated scheduling, recipient management, secure authentication, and encrypted email credentials using Node.js and MongoDB.
 
 [View Project on GitHub](https://github.com/sivaprakash2201/Email-Reminder-System.git)
 
