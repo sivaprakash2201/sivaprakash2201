@@ -9,9 +9,14 @@ I'm an aspiring software developer interested in Artificial Intelligence, Machin
 - 💻 Building practical software and real-world projects
 - 🌱 Continuously learning and improving my technical skills
 
-## 🚀 Featured Project
+## 🚀 Projects
 
-### AI-Based Road Quality Monitoring System
+### Email Reminder System
+
+A full-stack application that automates email reminders with secure user authentication, scheduled notifications, and reminder management using React.js, Node.js, Express.js, and MongoDB.
+[View Project on GitHub]
+
+### AI-Powered Road Monitoring and Management System
 
 An intelligent road monitoring solution that uses computer vision and IoT to identify road damage such as potholes and cracks.
 
@@ -21,11 +26,11 @@ An intelligent road monitoring solution that uses computer vision and IoT to ide
 
 ## 🛠️ Technical Skills
 
-- **Programming:** Python, Java, C
+- **Programming:** Python, Java, 
 - **Frontend:** HTML, CSS
 - **Database:** MySQL, MongoDB
 - **AI/ML:** Machine Learning 
-- **Tools:** Git, GitHub, VS Code, 
+- **Tools:** Git, GitHub, VS Code, Eclipse
 - **Cloud & DevOps:** Google Cloud, Jenkins
 
 ## 📌 Connect With Me
